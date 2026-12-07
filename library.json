@@ -1,0 +1,22 @@
+{
+  "name": "StopwatchLib",
+  "version": "1.0.1",
+  "description": "Measure code execution time in microseconds and convert elapsed periods to hertz.",
+  "keywords": [
+    "timing",
+    "stopwatch"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luisllamasbinaburo/Arduino-Stopwatch.git"
+  },
+  "authors": [
+    {
+      "name": "Luis Llamas",
+      "url": "https://www.luisllamas.es"
+    }
+  ],
+  "license": "Apache-2.0",
+  "frameworks": "arduino",
+  "platforms": "*"
+}
