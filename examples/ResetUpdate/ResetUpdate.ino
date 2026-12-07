@@ -1,30 +1,21 @@
-/***************************************************
-Copyright (c) 2017 Luis Llamas
-(www.luisllamas.es)
-
-Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License
- ****************************************************/
-
-#include "StopwatchLib.h"
+#include <StopwatchLib.h>
 
 Stopwatch stopwatch;
 
 void setup()
 {
-	Serial.begin(9600);
+    Serial.begin(115200);
+    stopwatch.SetTune(0); // Keep the raw micros() interval for this example.
 }
 
 void loop()
 {
-	//delay(20) simula la tarea a medir
-	stopwatch.Reset();
-	delay(20);
-	stopwatch.Update();
-	
-	Serial.print(stopwatch.GetElapsed()); 
-	Serial.print('\t'); 
-	Serial.println(stopwatch.GetFrequency());
-	Serial.println();
+    stopwatch.Reset();
+    delay(20); // Replace with the code to measure.
+    stopwatch.Update();
+    Serial.print(stopwatch.GetElapsed());
+    Serial.print(" us, ");
+    Serial.print(stopwatch.GetFrequency());
+    Serial.println(" Hz");
+    delay(500);
 }
